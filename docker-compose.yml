@@ -1,0 +1,12 @@
+# Local MongoDB for development — run: docker compose up -d
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - smart_waste_mongo:/data/db
+
+volumes:
+  smart_waste_mongo:
